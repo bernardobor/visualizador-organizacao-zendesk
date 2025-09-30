@@ -1,0 +1,30 @@
+{
+  "name": "Visualizador Dinâmico de Organização",
+  "author": {
+    "name": "Bernardo Ramos",
+    "email": "bernardo.ramos@eteg.com.br"
+  },
+  "defaultLocale": "pt",
+  "private": true,
+  "location": {
+    "support": {
+      "ticket_sidebar": "assets/app.html"
+    }
+  },
+  "version": "1.0.0",
+  "frameworkVersion": "2.0",
+  "parameters": [
+    {
+      "name": "organization_fields_to_show",
+      "type": "multiline",
+      "required": true,
+      "label": "IDs dos Campos da Organização",
+      "description": "Digite os Field IDs dos campos da organização que deseja exibir (um por linha). Exemplos: name, domain_names, organization_field_12345",
+      "default": "name\ndomain_names\nnotes"
+    }
+  ],
+  "domainWhitelist": [],
+  "singleInstall": true,
+  "signedUrls": false,
+  "noTemplate": false
+}

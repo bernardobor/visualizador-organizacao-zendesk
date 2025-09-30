@@ -1,0 +1,7 @@
+{
+    "app_id": 123456,
+    "installation_id": 789012,
+    "parameters": {
+      "organization_fields_to_show": "name\norganization_field_camada\norganization_field_csi\norganization_field_consultor_a_da_ies\norganization_field_solucoes_fundacred\norganization_field_meta_de_concessao\norganization_field_meta_de_renovacao\norganization_field_curso_de_medicina"
+    }
+  }
